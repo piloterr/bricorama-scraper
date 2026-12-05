@@ -173,14 +173,14 @@ Example response from the API reference, abridged — real values depend on the 
 | `images` | string[] |  |
 | `currency` | string |  |
 | `delivery` | string |  |
-| `was_price` | object |  |
+| `was_price` | null |  |
 | `description` | string |  |
 | `price_display` | string |  |
 | `specifications[]` | object[] |  |
 | `specifications[].name` | string |  |
 | `specifications[].value` | string |  |
-| `discount_display` | object |  |
-| `was_price_display` | object |  |
+| `discount_display` | null |  |
+| `was_price_display` | null |  |
 
 ## Bricorama Search API
 
@@ -318,21 +318,21 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].brand` | string |  |
 | `results[].image` | string |  |
 | `results[].price` | number |  |
-| `results[].seller` | object |  |
+| `results[].seller` | null |  |
 | `results[].currency` | string |  |
 | `results[].delivery` | string |  |
 | `results[].position` | integer |  |
-| `results[].was_price` | object |  |
+| `results[].was_price` | null |  |
 | `results[].availability` | string |  |
 | `results[].price_display` | string |  |
-| `results[].discount_display` | object |  |
-| `results[].was_price_display` | object |  |
+| `results[].discount_display` | null |  |
+| `results[].was_price_display` | null |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
-| `pagination.total_results` | object |  |
+| `pagination.total_pages` | null |  |
+| `pagination.total_results` | null |  |
 
 ## Code examples in other languages
 
