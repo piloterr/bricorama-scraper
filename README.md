@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Bricorama Product API](#bricorama-product-api) | `/v2/bricorama/product` | 1 | Read one Bricorama product from its URL. You get price, brand, and the product details. |
-| [Bricorama Search API](#bricorama-search-api) | `/v2/bricorama/search` | 1 | Search Bricorama by keyword or search URL and page the home-improvement grid. |
+| [Bricorama Product API](#bricorama-product-api) | `/v2/bricorama/product` | 100 | Read one Bricorama product from its URL. You get price, brand, and the product details. |
+| [Bricorama Search API](#bricorama-search-api) | `/v2/bricorama/search` | 100 | Search Bricorama by keyword or search URL and page the home-improvement grid. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Bricorama product from its URL. You get price, brand, and the product details.
 
-`GET | POST https://api.piloterr.com/v2/bricorama/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bricorama/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -186,7 +186,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Bricorama by keyword or search URL and page the home-improvement grid.
 
-`GET | POST https://api.piloterr.com/v2/bricorama/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bricorama/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -376,7 +376,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/bricorama/product` **1**, `/v2/bricorama/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/bricorama/product` **100**, `/v2/bricorama/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Bricorama API return?
 
